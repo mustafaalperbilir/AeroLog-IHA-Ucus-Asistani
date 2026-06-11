@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "753351825292",
+    "project_id": "ucusuyg",
+    "storage_bucket": "ucusuyg.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:753351825292:android:0071efef768a79470ba8a9",
+        "android_client_info": {
+          "package_name": "com.alperbilir.ucusuyg"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCx39FfPdwW-hFSTuVCgLnLlf3B0JB6qh0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

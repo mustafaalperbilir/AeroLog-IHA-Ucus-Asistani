@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="#F4F6F9"
+    android:gravity="center_horizontal">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Uçuş Öncesi Analiz"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="#1A237E"
+        android:layout_marginTop="16dp"
+        android:layout_marginBottom="24dp"/>
+
+    <EditText
+        android:id="@+id/etCityName"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:background="#FFFFFF"
+        android:elevation="2dp"
+        android:hint="Şehir Girin (Örn: Bandirma)"
+        android:textColor="#212121"
+        android:paddingLeft="16dp"
+        android:layout_marginBottom="16dp"/>
+
+    <Button
+        android:id="@+id/btnCheckWeather"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:text="HAVA DURUMUNU SORGULA"
+        android:backgroundTint="#1976D2"
+        android:textColor="#FFFFFF"
+        android:layout_marginBottom="32dp"/>
+
+    <!-- Analiz Sonuç Kartı -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="#FFFFFF"
+        android:elevation="4dp"
+        android:padding="16dp"
+        android:layout_marginBottom="32dp">
+
+        <TextView
+            android:id="@+id/tvTemp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Sıcaklık: -- °C"
+            android:textSize="18sp"
+            android:textColor="#424242"/>
+
+        <TextView
+            android:id="@+id/tvWind"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Rüzgar Hızı: -- m/s"
+            android:textSize="18sp"
+            android:textColor="#424242"
+            android:layout_marginTop="8dp"/>
+
+        <TextView
+            android:id="@+id/tvStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="DURUM: BEKLENİYOR"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#9E9E9E"
+            android:gravity="center"
+            android:layout_marginTop="16dp"
+            android:padding="8dp"/>
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/btnGoToLogbook"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:text="UÇUŞ KAYIT DEFTERİNE GEÇ"
+        android:backgroundTint="#4CAF50"
+        android:textColor="#FFFFFF"/>
+
+</LinearLayout>
